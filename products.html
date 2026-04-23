@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOSIGN - B2B Fintech Solution</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { inter: ['Inter', 'sans-serif'] },
+          colors: {
+            'grey-500': '#222222',
+            'grey-400': '#52576b',
+            'grey-200': '#dddddd',
+            'grey-100': '#ececec',
+            'primary-blue': '#2d5bff',
+            'primary-dark': '#223359',
+            'primary-teal': '#134562',
+            'neutral-04': '#d4d4d4',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-[#f4f4f4] text-grey-500">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 h-[80px] flex items-center justify-between px-8 lg:px-16">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+    </a>
+    <div class="hidden md:flex items-center">
+      <a href="company.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-teal transition-colors">Company</a>
+      <a href="products.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-primary-teal border-b-4 border-primary-teal transition-colors">Products</a>
+      <a href="partnership.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-teal transition-colors">Partnership</a>
+      <a href="csr.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-teal transition-colors">CSR &amp; News</a>
+    </div>
+    <div class="hidden md:flex items-center">
+      <button class="flex items-center gap-11 bg-white border border-grey-200 rounded-[5px] px-[10px] py-[10px] h-[38px] text-[14px] font-medium text-black hover:border-gray-400 transition-colors">
+        English
+        <img src="assets/icon-lang-arrow.svg" alt="" class="w-[22px] h-[18px]">
+      </button>
+    </div>
+    <button id="mobileMenuBtn" class="md:hidden p-2">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-gray-200 px-8 py-4">
+    <a href="company.html" class="block py-3 font-semibold text-grey-500">Company</a>
+    <a href="products.html" class="block py-3 font-semibold text-primary-teal">Products</a>
+    <a href="partnership.html" class="block py-3 font-semibold text-grey-500">Partnership</a>
+    <a href="csr.html" class="block py-3 font-semibold text-grey-500">CSR &amp; News</a>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="relative w-full h-[400px] md:h-[560px] flex items-center justify-center overflow-hidden">
+    <img src="assets/products-hero-bg.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-[rgba(19,69,98,0.4)]"></div>
+    <h1 class="relative z-10 text-white text-[40px] md:text-[60px] font-bold text-center tracking-[-1.2px]">
+      B2B Fintech Solution
+    </h1>
+  </section>
+
+  <!-- ===== PRODUCTS LIST ===== -->
+  <section class="px-4 md:px-16 py-[84px]">
+    <div class="max-w-[1152px] mx-auto flex flex-col gap-[70px]">
+
+      <!-- ====== PRODUCT 1: WeBill365 ====== -->
+      <div class="group bg-white rounded-[24px] overflow-hidden flex flex-col lg:flex-row h-auto lg:h-[350px] hover:shadow-xl transition-shadow duration-300">
+        <!-- Preview -->
+        <div class="bg-[#f9fafb] flex-1 relative overflow-hidden min-h-[250px] lg:min-h-0">
+          <div class="absolute left-[40px] top-[40px] bg-grey-100 rounded-[12px] p-[6px] shadow-sm">
+            <div class="flex items-center justify-between mb-[6px]">
+              <div class="flex gap-[3px]">
+                <span class="w-[6px] h-[6px] rounded-full bg-[#ff5f57]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#febc2e]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#28c840]"></span>
+              </div>
+              <div class="bg-white/50 rounded px-[10px] py-[3px] mx-4 flex-1 text-center">
+                <span class="text-[7px] text-[#767676]">https://</span><span class="text-[7px] text-[#171717]">www.webill365.com</span>
+              </div>
+              <div class="w-[48px]"></div>
+            </div>
+            <img src="assets/screenshot-wabooks.jpg" alt="WeBill365 Dashboard" class="rounded-[6px] w-[500px] h-auto object-cover object-top">
+          </div>
+          <div class="absolute right-0 top-0 w-[109px] h-full bg-gradient-to-l from-black/5 to-transparent"></div>
+        </div>
+        <!-- Info -->
+        <div class="flex-1 border-l border-grey-100 flex items-center p-8 lg:p-16 overflow-hidden">
+          <div class="flex flex-col gap-6 w-full">
+            <div class="flex items-center gap-1">
+              <span class="text-[32px] font-extrabold text-primary-teal italic tracking-tight">WeBill</span><span class="text-[32px] font-extrabold text-primary-blue tracking-tight">365</span>
+            </div>
+            <div class="border-b border-grey-100 pb-6 flex flex-col gap-4">
+              <p class="text-[22px] font-medium leading-[30px] text-grey-400 tracking-[-0.66px] opacity-90">
+                Perfect Billing &amp; Collection solution<br>
+                Best for Financial, Education, Telecom,<br>
+                Accounting, real estate and more.
+              </p>
+              <div class="flex gap-2">
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-cambodia.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Cambodia</span>
+                </span>
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-vietnam.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Vietnam</span>
+                </span>
+              </div>
+            </div>
+            <a href="#" class="group/link inline-flex items-center gap-[6px] text-[16px] font-medium text-grey-400 tracking-[-0.48px] hover:text-primary-teal transition-colors">
+              Explore product
+              <svg class="w-4 h-4 group-hover/link:translate-x-1 transition-transform" viewBox="0 0 16 16" fill="none"><path d="M3 3L13 13M13 13V3M13 13H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== PRODUCT 2: WABOOKS ====== -->
+      <div class="group bg-white rounded-[24px] overflow-hidden flex flex-col lg:flex-row h-auto lg:h-[350px] hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-[#f9fafb] flex-1 relative overflow-hidden min-h-[250px] lg:min-h-0">
+          <div class="absolute left-[40px] top-[40px] bg-grey-100 rounded-[12px] p-[6px] shadow-sm">
+            <div class="flex items-center justify-between mb-[6px]">
+              <div class="flex gap-[3px]">
+                <span class="w-[6px] h-[6px] rounded-full bg-[#ff5f57]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#febc2e]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#28c840]"></span>
+              </div>
+              <div class="bg-white/50 rounded px-[10px] py-[3px] mx-4 flex-1 text-center">
+                <span class="text-[7px] text-[#767676]">https://</span><span class="text-[7px] text-[#171717]">www.wabooks.com</span>
+              </div>
+              <div class="w-[48px]"></div>
+            </div>
+            <img src="assets/screenshot-wabooks.jpg" alt="WABOOKS Dashboard" class="rounded-[6px] w-[500px] h-auto object-cover object-top">
+          </div>
+          <div class="absolute right-0 top-0 w-[109px] h-full bg-gradient-to-l from-black/5 to-transparent"></div>
+        </div>
+        <div class="flex-1 border-l border-grey-100 flex items-center p-8 lg:p-16 overflow-hidden">
+          <div class="flex flex-col gap-6 w-full">
+            <div class="flex items-center gap-1">
+              <img src="assets/logo-wabooks-1.svg" alt="" class="h-[31px]">
+              <img src="assets/logo-wabooks-2.svg" alt="WABOOKS" class="h-[46px]">
+            </div>
+            <div class="border-b border-grey-100 pb-6 flex flex-col gap-4">
+              <p class="text-[22px] font-medium leading-[30px] text-grey-400 tracking-[-0.66px] opacity-90">
+                B2B fintech expense solution.<br>
+                Inspiration from Webcash&ndash;Kyungrinara<br>Target on SME Companies.
+              </p>
+              <div class="flex gap-2">
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-cambodia.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Cambodia</span>
+                </span>
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-vietnam.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Vietnam</span>
+                </span>
+              </div>
+            </div>
+            <a href="#" class="group/link inline-flex items-center gap-[6px] text-[16px] font-medium text-grey-400 tracking-[-0.48px] hover:text-primary-teal transition-colors">
+              Explore product
+              <svg class="w-4 h-4 group-hover/link:translate-x-1 transition-transform" viewBox="0 0 16 16" fill="none"><path d="M3 3L13 13M13 13V3M13 13H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== PRODUCT 3: WeUMS 365 ====== -->
+      <div class="group bg-white rounded-[24px] overflow-hidden flex flex-col lg:flex-row h-auto lg:h-[350px] hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-[#f9fafb] flex-1 relative overflow-hidden min-h-[250px] lg:min-h-0">
+          <div class="absolute left-[40px] top-[40px] bg-[#dfe1e5] rounded-[12px] p-[6px] shadow-sm">
+            <div class="flex items-center justify-between mb-[6px]">
+              <div class="flex gap-[3px]">
+                <span class="w-[6px] h-[6px] rounded-full bg-[#ff5f57]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#febc2e]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#28c840]"></span>
+              </div>
+              <div class="bg-white/40 rounded px-[10px] py-[3px] mx-4 flex-1 text-center">
+                <span class="text-[7px] text-[#767676]">https://</span><span class="text-[7px] text-[#171717]">www.weums.com</span>
+              </div>
+              <div class="w-[48px]"></div>
+            </div>
+            <img src="assets/screenshot-weums.jpg" alt="WeUMS 365 Dashboard" class="rounded-[6px] w-[500px] h-auto object-cover object-top">
+          </div>
+          <div class="absolute right-0 top-0 w-[109px] h-full bg-gradient-to-l from-black/5 to-transparent"></div>
+        </div>
+        <div class="flex-1 border-l border-grey-100 flex items-center p-8 lg:p-16 overflow-hidden">
+          <div class="flex flex-col gap-6 w-full">
+            <img src="assets/logo-weums.svg" alt="WeUMS 365" class="h-[46px] w-auto max-w-[178px]">
+            <div class="border-b border-grey-100 pb-6 flex flex-col gap-4">
+              <p class="text-[22px] font-medium leading-[30px] text-grey-400 tracking-[-0.66px] opacity-90">
+                Universal Messaging Service include digital platform such as SMS, Telegram, WeChat and more.
+              </p>
+              <div class="flex gap-2">
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-cambodia.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Cambodia</span>
+                </span>
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-vietnam.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Vietnam</span>
+                </span>
+              </div>
+            </div>
+            <a href="#" class="group/link inline-flex items-center gap-[6px] text-[16px] font-medium text-grey-400 tracking-[-0.48px] hover:text-primary-teal transition-colors">
+              Explore product
+              <svg class="w-4 h-4 group-hover/link:translate-x-1 transition-transform" viewBox="0 0 16 16" fill="none"><path d="M3 3L13 13M13 13V3M13 13H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== PRODUCT 4: WeInvoice ====== -->
+      <div class="group bg-white rounded-[24px] overflow-hidden flex flex-col lg:flex-row h-auto lg:h-[350px] hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-[#f9fafb] flex-1 relative overflow-hidden min-h-[250px] lg:min-h-0">
+          <div class="absolute left-[40px] top-[40px] bg-[#dfe1e5] rounded-[12px] p-[6px] shadow-sm">
+            <div class="flex items-center justify-between mb-[6px]">
+              <div class="flex gap-[3px]">
+                <span class="w-[6px] h-[6px] rounded-full bg-[#ff5f57]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#febc2e]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#28c840]"></span>
+              </div>
+              <div class="bg-white/40 rounded px-[10px] py-[3px] mx-4 flex-1 text-center">
+                <span class="text-[7px] text-[#767676]">https://</span><span class="text-[7px] text-[#171717]">www.weinvoice.com</span>
+              </div>
+              <div class="w-[48px]"></div>
+            </div>
+            <img src="assets/screenshot-weinvoice.jpg" alt="WeInvoice Dashboard" class="rounded-[6px] w-[500px] h-auto object-cover object-top">
+          </div>
+          <div class="absolute right-0 top-0 w-[109px] h-full bg-gradient-to-l from-black/5 to-transparent"></div>
+        </div>
+        <div class="flex-1 border-l border-grey-100 flex items-center p-8 lg:p-16 overflow-hidden">
+          <div class="flex flex-col gap-6 w-full">
+            <div class="flex items-center gap-[1.4px]">
+              <img src="assets/logo-weinvoice-1.svg" alt="" class="h-[34px]">
+              <img src="assets/logo-weinvoice-2.svg" alt="WeInvoice" class="h-[34px]">
+            </div>
+            <div class="border-b border-grey-100 pb-6 flex flex-col gap-4">
+              <p class="text-[22px] font-medium leading-[30px] text-grey-400 tracking-[-0.66px] opacity-90">
+                Gateway of electronic invoice exchange between sellers and the tax authority
+              </p>
+              <div class="flex gap-2">
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-cambodia.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Cambodia</span>
+                </span>
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-vietnam.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Vietnam</span>
+                </span>
+              </div>
+            </div>
+            <a href="#" class="group/link inline-flex items-center gap-[6px] text-[16px] font-medium text-grey-400 tracking-[-0.48px] hover:text-primary-teal transition-colors">
+              Explore product
+              <svg class="w-4 h-4 group-hover/link:translate-x-1 transition-transform" viewBox="0 0 16 16" fill="none"><path d="M3 3L13 13M13 13V3M13 13H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== PRODUCT 5: WeCMS ====== -->
+      <div class="group bg-white rounded-[24px] overflow-hidden flex flex-col lg:flex-row h-auto lg:h-[350px] hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-[#f9fafb] flex-1 relative overflow-hidden min-h-[250px] lg:min-h-0">
+          <div class="absolute left-[40px] top-[40px] bg-[#dfe1e5] rounded-[12px] p-[6px] shadow-sm">
+            <div class="flex items-center justify-between mb-[6px]">
+              <div class="flex gap-[3px]">
+                <span class="w-[6px] h-[6px] rounded-full bg-[#ff5f57]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#febc2e]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#28c840]"></span>
+              </div>
+              <div class="bg-white/40 rounded px-[10px] py-[3px] mx-4 flex-1 text-center">
+                <span class="text-[7px] text-[#767676]">https://</span><span class="text-[7px] text-[#171717]">www.wecms.com</span>
+              </div>
+              <div class="w-[48px]"></div>
+            </div>
+            <img src="assets/screenshot-wecms.jpg" alt="WeCMS Dashboard" class="rounded-[6px] w-[500px] h-auto object-cover object-top">
+          </div>
+          <div class="absolute right-0 top-0 w-[109px] h-full bg-gradient-to-l from-black/5 to-transparent"></div>
+        </div>
+        <div class="flex-1 border-l border-grey-100 flex items-center p-8 lg:p-16 overflow-hidden">
+          <div class="flex flex-col gap-6 w-full">
+            <img src="assets/logo-wecms.svg" alt="WeCMS" class="h-[34px] w-auto max-w-[154px]">
+            <div class="border-b border-grey-100 pb-6 flex flex-col gap-4">
+              <p class="text-[22px] font-medium leading-[30px] text-grey-400 tracking-[-0.66px] opacity-90">
+                Merge your multi Bank Account solution,<br>
+                Easy for CFO and Financial team.<br>
+                Target on Large Companies
+              </p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-vietnam.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Vietnam</span>
+                </span>
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3 opacity-50">
+                  <img src="assets/flag-cambodia.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Cambodia (soon)</span>
+                </span>
+              </div>
+            </div>
+            <a href="#" class="group/link inline-flex items-center gap-[6px] text-[16px] font-medium text-grey-400 tracking-[-0.48px] hover:text-primary-teal transition-colors">
+              Explore product
+              <svg class="w-4 h-4 group-hover/link:translate-x-1 transition-transform" viewBox="0 0 16 16" fill="none"><path d="M3 3L13 13M13 13V3M13 13H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== PRODUCT 6: WeLoan ====== -->
+      <div class="group bg-white rounded-[24px] overflow-hidden flex flex-col lg:flex-row h-auto lg:h-[350px] hover:shadow-xl transition-shadow duration-300">
+        <div class="bg-[#f9fafb] flex-1 relative overflow-hidden min-h-[250px] lg:min-h-0">
+          <div class="absolute left-[40px] top-[40px] bg-[#dfe1e5] rounded-[12px] p-[6px] shadow-sm">
+            <div class="flex items-center justify-between mb-[6px]">
+              <div class="flex gap-[3px]">
+                <span class="w-[6px] h-[6px] rounded-full bg-[#ff5f57]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#febc2e]"></span>
+                <span class="w-[6px] h-[6px] rounded-full bg-[#28c840]"></span>
+              </div>
+              <div class="bg-white/40 rounded px-[10px] py-[3px] mx-4 flex-1 text-center">
+                <span class="text-[7px] text-[#767676]">https://</span><span class="text-[7px] text-[#171717]">www.weloan.com</span>
+              </div>
+              <div class="w-[48px]"></div>
+            </div>
+            <img src="assets/screenshot-weloan.jpg" alt="WeLoan Dashboard" class="rounded-[6px] w-[500px] h-auto object-cover object-top">
+          </div>
+          <div class="absolute right-0 top-0 w-[109px] h-full bg-gradient-to-l from-black/5 to-transparent"></div>
+        </div>
+        <div class="flex-1 border-l border-grey-100 flex items-center p-8 lg:p-16 overflow-hidden">
+          <div class="flex flex-col gap-6 w-full">
+            <img src="assets/logo-weloan.svg" alt="WeLoan" class="h-[34px] w-auto max-w-[166px]">
+            <div class="border-b border-grey-100 pb-6 flex flex-col gap-4">
+              <p class="text-[22px] font-medium leading-[30px] text-grey-400 tracking-[-0.66px] opacity-90">
+                Specialized on Loan Product management for Financial Company for both mobile &amp; web.
+              </p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3">
+                  <img src="assets/flag-cambodia.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Cambodia</span>
+                </span>
+                <span class="inline-flex items-center gap-[6px] bg-[#edf1f7] border border-[#e1e7ef] rounded-[8px] h-[32px] px-3 opacity-50">
+                  <img src="assets/flag-vietnam.svg" alt="" class="w-4 h-3">
+                  <span class="text-[14px] font-semibold text-grey-400 tracking-[-0.1px]">Vietnam (soon)</span>
+                </span>
+              </div>
+            </div>
+            <a href="#" class="group/link inline-flex items-center gap-[6px] text-[16px] font-medium text-grey-400 tracking-[-0.48px] hover:text-primary-teal transition-colors">
+              Explore product
+              <svg class="w-4 h-4 group-hover/link:translate-x-1 transition-transform" viewBox="0 0 16 16" fill="none"><path d="M3 3L13 13M13 13V3M13 13H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-white border-t border-neutral-04 px-8 lg:px-16 py-16">
+    <div class="max-w-[1152px] mx-auto flex flex-col lg:flex-row items-start justify-between gap-10">
+      <a href="index.html" class="shrink-0">
+        <img src="assets/footer-logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+      </a>
+      <div class="text-[14px] font-medium text-grey-500 tracking-[-0.28px] leading-[22px]">
+        <p>#C168 (Tela Office Building 2nd Floor), Russian Federation Blvd (#110),</p>
+        <p>Toeuk Thla, Sen Sok, Phnom Penh, Cambodia</p>
+        <br>
+        <p>Business Hour: Mon - Fri (08:00 to 17:00)</p>
+        <p>Email: info@kosign.com.kh</p>
+        <p>Tel: (+855) 23 900 530</p>
+        <br>
+        <p>&copy; 2026 KOSIGN (Cambodia) Investment Co.,Ltd.</p>
+      </div>
+      <div class="flex flex-col items-end justify-between self-stretch gap-6">
+        <button class="flex items-center gap-[30px] bg-white border border-grey-200 rounded-[5px] px-[10px] py-[10px] h-[38px] text-[14px] font-medium text-grey-500 hover:border-gray-400 transition-colors">
+          Family site
+          <img src="assets/icon-down.svg" alt="" class="w-[22px] h-[18px]">
+        </button>
+        <div class="flex gap-4">
+          <a href="#" class="hover:opacity-70 transition-opacity"><img src="assets/icon-facebook.svg" alt="Facebook" class="w-[28px] h-[28px]"></a>
+          <a href="#" class="hover:opacity-70 transition-opacity"><img src="assets/icon-linkedin.svg" alt="LinkedIn" class="w-[28px] h-[28px]"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOSIGN - Partnership Network</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Golos+Text:wght@700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { inter: ['Inter', 'sans-serif'], golos: ['Golos Text', 'sans-serif'] },
+          colors: {
+            'grey-500': '#222222',
+            'grey-400': '#52576b',
+            'grey-200': '#dddddd',
+            'grey-100': '#ececec',
+            'primary-teal': '#134562',
+            'neutral-04': '#d4d4d4',
+            'neutral-10': '#171717',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-grey-500">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 h-[80px] flex items-center justify-between px-8 lg:px-16">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+    </a>
+    <div class="hidden md:flex items-center">
+      <a href="company.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-teal transition-colors">Company</a>
+      <a href="products.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-teal transition-colors">Products</a>
+      <a href="partnership.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-primary-teal border-b-4 border-primary-teal transition-colors">Partnership</a>
+      <a href="csr.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-teal transition-colors">CSR &amp; News</a>
+    </div>
+    <div class="hidden md:flex items-center">
+      <button class="flex items-center gap-11 bg-white border border-grey-200 rounded-[5px] px-[10px] py-[10px] h-[38px] text-[14px] font-medium text-black hover:border-gray-400 transition-colors">
+        English
+        <img src="assets/icon-lang-arrow.svg" alt="" class="w-[22px] h-[18px]">
+      </button>
+    </div>
+    <button id="mobileMenuBtn" class="md:hidden p-2">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-gray-200 px-8 py-4">
+    <a href="company.html" class="block py-3 font-semibold text-grey-500">Company</a>
+    <a href="products.html" class="block py-3 font-semibold text-grey-500">Products</a>
+    <a href="partnership.html" class="block py-3 font-semibold text-primary-teal">Partnership</a>
+    <a href="csr.html" class="block py-3 font-semibold text-grey-500">CSR &amp; News</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="relative w-full h-[400px] md:h-[560px] flex items-center justify-center overflow-hidden">
+    <img src="assets/partnership-hero-bg.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-[rgba(19,69,98,0.4)]"></div>
+    <h1 class="relative z-10 text-white text-[40px] md:text-[60px] font-bold text-center tracking-[-1.2px]">Partnership Network</h1>
+  </section>
+
+  <!-- ===== CONTENT ===== -->
+  <section class="px-6 md:px-16 py-[84px]">
+    <div class="max-w-[1152px] mx-auto flex flex-col gap-[70px]">
+
+      <!-- ===== TAX ACCOUNTANT NETWORK ===== -->
+      <div class="flex flex-col gap-[34px]">
+        <div class="border-b-2 border-neutral-10 pb-[34px]">
+          <h2 class="text-[32px] font-bold text-neutral-10 tracking-[-0.64px] font-golos">KOSIGN Tax Accountant Network</h2>
+        </div>
+
+        <div class="flex flex-col gap-[50px]">
+          <!-- Partner 1: SM Global -->
+          <div class="group flex flex-col sm:flex-row gap-[50px] items-start hover:bg-gray-50 -mx-4 px-4 py-4 rounded-xl transition-colors">
+            <div class="w-[204px] shrink-0 flex items-start justify-center">
+              <img src="assets/partner-smglobal.png" alt="SM Global Accounting" class="w-[204px] h-auto object-contain">
+            </div>
+            <div class="flex flex-col gap-[15px] flex-1 min-w-0">
+              <h3 class="text-[20px] font-bold text-primary-teal tracking-[-0.4px] leading-[26px]">S M GLOBAL ACCOUNTING &amp; CONSULTING CO., LTD.</h3>
+              <ul class="list-disc ml-[24px] text-[16px] font-medium text-grey-500 leading-[32px]">
+                <li>Representative : Yang Songmo</li>
+                <li>Website : <a href="https://smacct.com" class="underline hover:text-primary-teal transition-colors">smacct.com</a></li>
+                <li>Email : info@smacct.com</li>
+                <li>Phone Number : +855 023 990 853</li>
+                <li>Address : No. 23. 1F, Phnom Penh Hotel, No 53. ,Monivong Blvd, Sangkat Srah Chok, Khan Daun Penh, Phnom Penh, Cambodia</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Partner 2: A&P Accounting -->
+          <div class="group flex flex-col sm:flex-row gap-[50px] items-start hover:bg-gray-50 -mx-4 px-4 py-4 rounded-xl transition-colors">
+            <div class="w-[204px] shrink-0 flex items-start justify-center">
+              <img src="assets/partner-anp.png" alt="A&P Accounting" class="w-[204px] h-auto object-contain">
+            </div>
+            <div class="flex flex-col gap-[15px] flex-1 min-w-0">
+              <h3 class="text-[20px] font-bold text-primary-teal tracking-[-0.4px] leading-[26px]">Andrew &amp; Philip Accounting Co., Ltd. (A&amp;P Accounting)</h3>
+              <ul class="list-disc ml-[24px] text-[16px] font-medium text-grey-500 leading-[32px]">
+                <li>Representative : Se Sokneang</li>
+                <li>Website : <a href="https://anpaccounting.com" class="underline hover:text-primary-teal transition-colors">anpaccounting.com</a></li>
+                <li>Email : info@anpaccounting.com</li>
+                <li>Phone Number : +855 23 964 888/999</li>
+                <li>Address : #.9E1, St. 608, Boeung Kak II, Tuol Kok, Phnom Penh, Cambodia</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Partner 3: Acclime Cambodia -->
+          <div class="group flex flex-col sm:flex-row gap-[50px] items-start hover:bg-gray-50 -mx-4 px-4 py-4 rounded-xl transition-colors">
+            <div class="w-[204px] shrink-0 flex items-start justify-center">
+              <img src="assets/partner-acclime.png" alt="Acclime Cambodia" class="w-[204px] h-auto object-contain">
+            </div>
+            <div class="flex flex-col gap-[15px] flex-1 min-w-0">
+              <h3 class="text-[20px] font-bold text-primary-teal tracking-[-0.4px] leading-[26px]">Acclime Cambodia</h3>
+              <ul class="list-disc ml-[24px] text-[16px] font-medium text-grey-500 leading-[32px]">
+                <li>Representative : Hugh Darwell</li>
+                <li>Website : <a href="https://cambodia.acclime.com" class="underline hover:text-primary-teal transition-colors">cambodia.acclime.com</a></li>
+                <li>Email : infocambodia@acclime.com</li>
+                <li>Phone Number : +855 23 215 960</li>
+                <li>Address : Urban Village Phase 1 (Block B No.1159), Samdach Hun Sen Blvd, Phnom Penh, Cambodia</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== BANK PARTNERSHIP ===== -->
+      <div class="flex flex-col gap-[34px]">
+        <div class="border-b-2 border-neutral-10 pb-[34px]">
+          <h2 class="text-[32px] font-bold text-neutral-10 tracking-[-0.64px] font-golos">Bank Partnership</h2>
+        </div>
+
+        <div class="flex flex-col gap-[50px]">
+          <!-- Bank 1: Shinhan Bank -->
+          <div class="group flex flex-col sm:flex-row gap-[50px] items-start hover:bg-gray-50 -mx-4 px-4 py-4 rounded-xl transition-colors">
+            <div class="w-[204px] shrink-0 flex items-start justify-center">
+              <img src="assets/bank-shinhan-full.png" alt="Shinhan Bank Cambodia" class="w-[204px] h-auto object-contain">
+            </div>
+            <div class="flex flex-col gap-[15px] flex-1 min-w-0">
+              <h3 class="text-[20px] font-bold text-primary-teal tracking-[-0.4px] leading-[26px]">Shinhan Bank Cambodia</h3>
+              <ul class="list-disc ml-[24px] text-[16px] font-medium text-grey-500 leading-[32px]">
+                <li>Website : <a href="https://shinhan.com.kh" class="underline hover:text-primary-teal transition-colors">shinhan.com.kh</a></li>
+                <li>MOU Year : 2025</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bank 2: KB Prasac -->
+          <div class="group flex flex-col sm:flex-row gap-[50px] items-start hover:bg-gray-50 -mx-4 px-4 py-4 rounded-xl transition-colors">
+            <div class="w-[204px] shrink-0 flex items-start justify-center">
+              <img src="assets/bank-kbprasac-full.svg" alt="KB Prasac Bank" class="w-[204px] h-auto object-contain">
+            </div>
+            <div class="flex flex-col gap-[15px] flex-1 min-w-0">
+              <h3 class="text-[20px] font-bold text-primary-teal tracking-[-0.4px] leading-[26px]">KB Prasac Bank</h3>
+              <ul class="list-disc ml-[24px] text-[16px] font-medium text-grey-500 leading-[32px]">
+                <li>Website : <a href="https://kbprasacbank.com.kh" class="underline hover:text-primary-teal transition-colors">kbprasacbank.com.kh</a></li>
+                <li>MOU Year : 2025</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bank 3: PPC Bank -->
+          <div class="group flex flex-col sm:flex-row gap-[50px] items-start hover:bg-gray-50 -mx-4 px-4 py-4 rounded-xl transition-colors">
+            <div class="w-[204px] shrink-0 flex items-start justify-center">
+              <img src="assets/bank-ppcbank-full.png" alt="Phnom Penh Commercial Bank" class="w-[204px] h-auto object-contain">
+            </div>
+            <div class="flex flex-col gap-[15px] flex-1 min-w-0">
+              <h3 class="text-[20px] font-bold text-primary-teal tracking-[-0.4px] leading-[26px]">Phnom Penh Commercial Bank</h3>
+              <ul class="list-disc ml-[24px] text-[16px] font-medium text-grey-500 leading-[32px]">
+                <li>Website : <a href="https://ppcbank.com.kh" class="underline hover:text-primary-teal transition-colors">ppcbank.com.kh</a></li>
+                <li>MOU Year : 2025</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-t border-neutral-04 px-8 lg:px-16 py-16">
+    <div class="max-w-[1152px] mx-auto flex flex-col lg:flex-row items-start justify-between gap-10">
+      <a href="index.html" class="shrink-0">
+        <img src="assets/footer-logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+      </a>
+      <div class="text-[14px] font-medium text-grey-500 tracking-[-0.28px] leading-[22px]">
+        <p>#C168 (Tela Office Building 2nd Floor), Russian Federation Blvd (#110),</p>
+        <p>Toeuk Thla, Sen Sok, Phnom Penh, Cambodia</p>
+        <br>
+        <p>Business Hour: Mon - Fri (08:00 to 17:00)</p>
+        <p>Email: info@kosign.com.kh</p>
+        <p>Tel: (+855) 23 900 530</p>
+        <br>
+        <p>&copy; 2026 KOSIGN (Cambodia) Investment Co.,Ltd.</p>
+      </div>
+      <div class="flex flex-col items-end justify-between self-stretch gap-6">
+        <button class="flex items-center gap-[30px] bg-white border border-grey-200 rounded-[5px] px-[10px] py-[10px] h-[38px] text-[14px] font-medium text-grey-500 hover:border-gray-400 transition-colors">
+          Family site
+          <img src="assets/icon-down.svg" alt="" class="w-[22px] h-[18px]">
+        </button>
+        <div class="flex gap-4">
+          <a href="#" class="hover:opacity-70 transition-opacity"><img src="assets/icon-facebook.svg" alt="Facebook" class="w-[28px] h-[28px]"></a>
+          <a href="#" class="hover:opacity-70 transition-opacity"><img src="assets/icon-linkedin.svg" alt="LinkedIn" class="w-[28px] h-[28px]"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

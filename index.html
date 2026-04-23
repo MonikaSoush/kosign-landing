@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOSIGN - Global Digital Experts on B2B Fintech</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            'grey-500': '#222222',
+            'grey-400': '#52576b',
+            'grey-200': '#dddddd',
+            'primary-blue': '#2d5bff',
+            'primary-dark': '#223359',
+            'primary-teal': '#134562',
+            'violet': '#6449fc',
+            'blue-deep': '#2851e5',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+
+    /* Accordion animation */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, opacity 0.3s ease;
+      opacity: 0;
+    }
+    .accordion-item.active .accordion-content {
+      max-height: 300px;
+      opacity: 1;
+    }
+    .accordion-item .chevron-icon {
+      transition: transform 0.3s ease;
+    }
+    .accordion-item.active .chevron-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Dashed connector lines for products */
+    .product-connector {
+      border-left: 2px dashed #ccc;
+    }
+    .product-connector-purple {
+      border-left: 2px dashed #6449fc;
+    }
+  </style>
+</head>
+<body class="bg-white text-grey-500 font-inter">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 h-[80px] flex items-center justify-between px-8 lg:px-16">
+    <a href="index.html" class="shrink-0">
+      <img src="assets/logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+    </a>
+    <div class="hidden md:flex items-center">
+      <a href="company.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-blue transition-colors">Company</a>
+      <a href="products.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-blue transition-colors">Products</a>
+      <a href="partnership.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-blue transition-colors">Partnership</a>
+      <a href="csr.html" class="flex items-center justify-center w-[150px] h-[80px] text-[16px] font-semibold text-grey-500 hover:text-primary-blue transition-colors">CSR &amp; News</a>
+    </div>
+    <div class="hidden md:flex items-center">
+      <button class="flex items-center gap-11 bg-white border border-grey-200 rounded-[5px] px-[10px] py-[10px] h-[38px] text-[14px] font-medium text-black hover:border-gray-400 transition-colors">
+        English
+        <img src="assets/icon-lang-arrow.svg" alt="" class="w-[22px] h-[18px]">
+      </button>
+    </div>
+    <!-- Mobile menu button -->
+    <button id="mobileMenuBtn" class="md:hidden p-2">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-gray-200 px-8 py-4">
+    <a href="company.html" class="block py-3 font-semibold text-grey-500">Company</a>
+    <a href="products.html" class="block py-3 font-semibold text-grey-500">Products</a>
+    <a href="partnership.html" class="block py-3 font-semibold text-grey-500">Partnership</a>
+    <a href="csr.html" class="block py-3 font-semibold text-grey-500">CSR &amp; News</a>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="relative w-full h-[500px] md:h-[700px] lg:h-[828px] flex items-center justify-center overflow-hidden">
+    <img src="assets/hero-bg.jpg" alt="KOSIGN Team" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-[rgba(19,69,98,0.4)]"></div>
+    <h1 class="relative z-10 text-white text-[36px] md:text-[48px] lg:text-[60px] font-bold text-center tracking-[-1.2px] leading-tight">
+      Global Digital Experts<br>on B2B Fintech
+    </h1>
+  </section>
+
+  <!-- ===== LOCAL & GLOBAL SCALE SECTION ===== -->
+  <section class="bg-white rounded-t-[60px] -mt-12 relative z-10 px-6 md:px-16 py-16">
+    <!-- Header -->
+    <div class="flex flex-col items-center gap-[30px] max-w-[940px] mx-auto text-center">
+      <div class="relative">
+        <h2 class="text-[32px] md:text-[48px] font-medium text-grey-500 tracking-[-0.96px]">
+          We operate at both <span class="font-bold text-primary-dark">'local and global scale'</span>
+        </h2>
+        <div class="hidden md:block absolute right-0 top-[41px] w-[493px] h-[16px] bg-[#d8e9ff] -z-10"></div>
+      </div>
+      <p class="text-[18px] md:text-[24px] leading-[32px] tracking-[-0.48px]">
+        <span class="font-bold text-primary-teal">B2B Fintech Solution </span>
+        <span class="font-medium">that connect with various</span>
+        <span class="font-bold text-primary-teal"> financial institutions and MFIs in Cambodia </span>
+        <span class="font-bold text-primary-teal">e-Finance Solutions </span>
+        <span class="font-medium">to integrate with </span>
+        <span class="font-bold text-primary-teal">National Bank of Cambodia</span>
+      </p>
+    </div>
+
+    <!-- KOSIGN Logo -->
+    <div class="flex justify-center my-8">
+      <img src="assets/kosign-logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+    </div>
+
+    <!-- Diagram / Flow -->
+    <div class="max-w-[1155px] mx-auto">
+      <!-- Top Row -->
+      <div class="flex flex-col lg:flex-row items-center justify-center gap-4">
+        <!-- Left: Entity pills -->
+        <div class="flex flex-col gap-[15px] shrink-0">
+          <div class="flex items-center justify-center gap-[10px] w-[300px] h-[80px] bg-white border border-grey-200 rounded-[15px] px-6 hover:shadow-md hover:border-primary-blue transition-all cursor-pointer">
+            <img src="assets/icon-bag.svg" alt="" class="w-[30px] h-[30px]">
+            <span class="text-[16px] text-grey-500 tracking-[-0.32px]">Cambodia SMEs</span>
+          </div>
+          <div class="flex items-center justify-center gap-[10px] w-[300px] h-[80px] bg-white border border-grey-200 rounded-[15px] px-6 hover:shadow-md hover:border-primary-blue transition-all cursor-pointer">
+            <img src="assets/icon-bank.svg" alt="" class="w-[30px] h-[30px]">
+            <span class="text-[16px] text-grey-500 tracking-[-0.32px]">Financial Institutions</span>
+          </div>
+          <div class="flex items-center justify-center gap-[10px] w-[300px] h-[80px] bg-white border border-grey-200 rounded-[15px] px-6 hover:shadow-md hover:border-primary-blue transition-all cursor-pointer">
+            <img src="assets/icon-gov.svg" alt="" class="w-[30px] h-[30px]">
+            <span class="text-[16px] text-grey-500 tracking-[-0.32px]">Government Agencies</span>
+          </div>
+        </div>
+
+        <!-- Left arrows -->
+        <div class="hidden lg:flex flex-col gap-[59px] items-center">
+          <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+            <svg class="w-4 h-4 text-white rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </div>
+          <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+            <svg class="w-4 h-4 text-white rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </div>
+          <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+            <svg class="w-4 h-4 text-white rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Center: B2B Fintech Products Card -->
+        <div class="bg-white border-4 border-grey-500 rounded-[15px] w-full max-w-[419px] pt-[44px] pb-[20px] px-[20px] flex flex-col items-center overflow-hidden hover:shadow-xl transition-shadow">
+          <h3 class="text-[32px] font-bold text-grey-500 tracking-[-0.64px] text-center mb-[44px]">B2B Fintech Products</h3>
+          <div class="bg-primary-blue rounded-[10px] w-full py-[37px] px-[20px] flex flex-col items-center gap-[7px]">
+            <span class="text-white text-[20px] font-bold tracking-[-0.4px]">WeBill365</span>
+            <span class="text-white text-[20px] font-bold tracking-[-0.4px]">WABOOKS Cambodia</span>
+            <span class="text-white text-[20px] font-bold tracking-[-0.4px]">Morningmate</span>
+          </div>
+        </div>
+
+        <!-- Right arrows -->
+        <div class="hidden lg:flex flex-col gap-[100px] items-center">
+          <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+            <svg class="w-4 h-4 text-white rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </div>
+          <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+            <svg class="w-4 h-4 text-white rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Right: Service pills -->
+        <div class="flex flex-col gap-[10px] shrink-0">
+          <div class="flex items-center gap-[10px] w-[300px] h-[80px] bg-white border-2 border-grey-200 rounded-[15px] px-[48px] py-[25px] hover:shadow-md hover:border-primary-blue transition-all cursor-pointer">
+            <img src="assets/icon-network.svg" alt="" class="w-[30px] h-[30px]">
+            <span class="text-[16px] text-grey-500 tracking-[-0.32px]">Tax accountant Network</span>
+          </div>
+          <div class="flex items-center justify-center gap-[10px] w-[300px] h-[80px] bg-white border-2 border-grey-200 rounded-[15px] px-6 hover:shadow-md hover:border-primary-blue transition-all cursor-pointer">
+            <img src="assets/icon-bank-toolbox.svg" alt="" class="w-[30px] h-[30px]">
+            <span class="text-[16px] text-grey-500 tracking-[-0.32px]">National Tax Service</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom arrows -->
+      <div class="flex items-center justify-center gap-[151px] my-4">
+        <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+          <svg class="w-4 h-4 text-white rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+        </div>
+        <div class="w-[36px] h-[36px] rounded-full bg-[#52576b] border-[5px] border-white shadow-[0px_2px_10px_1px_rgba(73,83,127,0.3)] flex items-center justify-center hover:bg-primary-blue transition-colors cursor-pointer">
+          <svg class="w-4 h-4 text-white rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+        </div>
+      </div>
+
+      <!-- Bottom Row: e-Finance + IT Outsourcing -->
+      <div class="flex flex-col md:flex-row gap-[31px] justify-center">
+        <!-- e-Finance Solutions Card -->
+        <div class="bg-white border-4 border-grey-500 rounded-[15px] w-full max-w-[419px] pt-[44px] pb-[20px] px-[20px] flex flex-col items-center overflow-hidden hover:shadow-xl transition-shadow">
+          <h3 class="text-[32px] font-bold text-grey-500 tracking-[-0.64px] text-center mb-[44px]">e-Finance Solutions</h3>
+          <div class="bg-violet rounded-[10px] w-full py-[37px] px-[20px] flex flex-col items-center gap-[20px]">
+            <div class="text-center">
+              <span class="text-white text-[20px] font-bold tracking-[-0.4px] block">NBC Integration</span>
+              <span class="text-white text-[20px] font-medium tracking-[-0.4px] opacity-50 block">(CSS, RFT, Bakong, etc.)</span>
+            </div>
+            <span class="text-white text-[20px] font-bold tracking-[-0.4px]">Mobile Banking</span>
+          </div>
+        </div>
+
+        <!-- Global IT Outsourcing Card -->
+        <div class="bg-white border-4 border-grey-500 rounded-[15px] w-full max-w-[419px] pt-[44px] pb-[20px] px-[20px] flex flex-col items-center overflow-hidden hover:shadow-xl transition-shadow">
+          <h3 class="text-[32px] font-bold text-grey-500 tracking-[-0.64px] text-center mb-[44px]">Global IT Outsourcing</h3>
+          <div class="bg-blue-deep rounded-[10px] w-full h-[184px] py-[37px] px-[20px] flex flex-col items-center justify-center">
+            <span class="text-white text-[20px] font-bold tracking-[-0.4px] text-center leading-[30px]">Mobile, B2B Web,<br>Scraping, Publishing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUTSOURCING SERVICE ===== -->
+  <section class="px-6 md:px-16 py-16">
+    <div class="max-w-[1152px] mx-auto">
+      <h2 class="text-[48px] font-bold text-grey-500 tracking-[-0.96px] text-center mb-[60px]">Outsourcing Service</h2>
+
+      <div class="flex flex-col lg:flex-row gap-16 items-start">
+        <!-- Accordion -->
+        <div class="flex-1 min-w-0">
+          <!-- Item 1: Scraping (active) -->
+          <div class="accordion-item active border-b border-grey-200 py-4 cursor-pointer" onclick="toggleAccordion(this)">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-4 items-end">
+                <span class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] opacity-30 w-[44px]">01</span>
+                <span class="text-[32px] font-medium text-grey-500 tracking-[-0.96px]">Scraping</span>
+              </div>
+              <div class="w-[44px] h-[44px] rounded-full bg-[#f5f5f5] flex items-center justify-center hover:bg-gray-200 transition-colors">
+                <svg class="chevron-icon w-5 h-5 text-grey-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+              </div>
+            </div>
+            <div class="accordion-content pl-[60px] pr-6 mt-4">
+              <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">We help businesses access the financial data they need. Through powerful APIs, we collect and organize information from banking, tax, card, and other platforms—making complex data easy to use.</p>
+            </div>
+          </div>
+
+          <!-- Item 2: Mobile Banking -->
+          <div class="accordion-item py-4 cursor-pointer" onclick="toggleAccordion(this)">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-4 items-end">
+                <span class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] opacity-30 w-[44px]">02</span>
+                <span class="text-[32px] font-medium text-grey-500 tracking-[-0.96px]">Mobile Banking</span>
+              </div>
+              <div class="w-[44px] h-[44px] rounded-full bg-[#f5f5f5] flex items-center justify-center hover:bg-gray-200 transition-colors">
+                <svg class="chevron-icon w-5 h-5 text-grey-400 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+              </div>
+            </div>
+            <div class="accordion-content pl-[60px] pr-6 mt-4">
+              <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">We build secure, scalable mobile banking solutions that transform complex banking requirements into streamlined digital experiences for financial institutions across Cambodia.</p>
+            </div>
+          </div>
+
+          <!-- Item 3: B2B Web -->
+          <div class="accordion-item py-4 cursor-pointer" onclick="toggleAccordion(this)">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-4 items-end">
+                <span class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] opacity-30 w-[44px]">03</span>
+                <span class="text-[32px] font-medium text-grey-500 tracking-[-0.96px]">B2B Web</span>
+              </div>
+              <div class="w-[44px] h-[44px] rounded-full bg-[#f5f5f5] flex items-center justify-center hover:bg-gray-200 transition-colors">
+                <svg class="chevron-icon w-5 h-5 text-grey-400 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+              </div>
+            </div>
+            <div class="accordion-content pl-[60px] pr-6 mt-4">
+              <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">This service allows businesses to maintain up-to-date content and ensure that new features, improvements, and information are properly prepared for release through their frontend platforms.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image -->
+        <div class="flex-1 min-w-0">
+          <div class="rounded-[32px] overflow-hidden h-[400px] lg:h-[582px]">
+            <img src="assets/outsourcing-img.jpg" alt="Outsourcing Service" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICE SYSTEM MAINTENANCE ===== -->
+  <section class="px-6 md:px-16 py-16">
+    <div class="max-w-[1178px] mx-auto">
+      <h2 class="text-[48px] font-bold text-grey-500 tracking-[-0.96px] text-center mb-[60px]">Service System Maintanence</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- NBC Integration -->
+        <div class="group cursor-pointer">
+          <div class="rounded-[8px] overflow-hidden h-[302px] mb-8">
+            <img src="assets/service-nbc.jpg" alt="NBC Integration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </div>
+          <h3 class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] leading-[42px] mb-4">NBC<br>Integration</h3>
+          <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">We provide specialized technical integration that connects commercial banks and micro-finance institutions to Cambodia's national payment backbone. Our services enable seamless interoperability for ATM networks and modern digital transfer systems.</p>
+        </div>
+
+        <!-- Internet Service -->
+        <div class="group cursor-pointer">
+          <div class="rounded-[8px] overflow-hidden h-[302px] mb-8">
+            <img src="assets/service-internet.jpg" alt="Internet Service" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </div>
+          <h3 class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] leading-[42px] mb-4">Internet<br>Service</h3>
+          <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">Our internet service solution is engineered for institutions that require zero downtime and high-integrity data transmission. We provide a dedicated, private connection that bypasses the congestion of the public internet.</p>
+        </div>
+
+        <!-- Infrastructure Service -->
+        <div class="group cursor-pointer">
+          <div class="rounded-[8px] overflow-hidden h-[302px] mb-8">
+            <img src="assets/service-infra.jpg" alt="Infrastructure Service" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </div>
+          <h3 class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] leading-[42px] mb-4">Infrastructure Service</h3>
+          <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">Infrastructure solutions are engineered to meet the rigorous demands of the global financial industry. We bridge the gap between legacy financial systems and modern digital agility.</p>
+        </div>
+
+        <!-- Mobile Banking -->
+        <div class="group cursor-pointer">
+          <div class="rounded-[8px] overflow-hidden h-[302px] mb-8">
+            <img src="assets/service-mobile.jpg" alt="Mobile Banking" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </div>
+          <h3 class="text-[32px] font-medium text-grey-500 tracking-[-0.96px] leading-[42px] mb-4">Mobile<br>Banking</h3>
+          <p class="text-[18px] font-medium leading-[24px] text-grey-400 tracking-[-0.36px]">We focus on development services that deliver secure, scalable, and compliant software solutions for the financial sector. We specialize in transforming complex banking requirements into streamlined digital experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR PRODUCTS ===== -->
+  <section id="products" class="bg-[#f4f4f4] py-[84px] px-6 md:px-16">
+    <div class="max-w-[1280px] mx-auto">
+      <h2 class="text-[48px] font-bold text-grey-500 tracking-[-0.96px] text-center mb-[70px]">Our Products</h2>
+
+      <div class="flex flex-col items-center">
+        <!-- Product Cards -->
+        <div class="flex flex-col md:flex-row items-center md:items-start justify-center gap-0">
+          <!-- WeBill365 -->
+          <div class="pt-[70px]">
+            <div class="group bg-primary-dark rounded-[16px] w-[240px] h-[480px] p-[30px] flex flex-col justify-between relative overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer">
+              <h3 class="text-[26px] font-bold text-white tracking-[-0.52px] leading-[34px] relative z-10">WeBill365</h3>
+              <div class="flex flex-col gap-[30px] items-start relative z-10">
+                <p class="text-[16px] font-medium text-white tracking-[-0.32px] leading-[24px]">Virtual account<br>billing platform.</p>
+                <div class="w-[32px] h-[32px] border border-white rounded-[5px] flex items-center justify-center hover:bg-white/20 transition-colors">
+                  <svg class="w-[5px] h-[10px] text-white" fill="currentColor" viewBox="0 0 5 10"><path d="M0 0l5 5-5 5z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- WABOOKS Cambodia -->
+          <div>
+            <div class="group bg-primary-blue rounded-[16px] w-[240px] h-[480px] p-[30px] flex flex-col justify-between relative overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer">
+              <h3 class="text-[26px] font-bold text-white tracking-[-0.52px] leading-[34px] relative z-10">WABOOKS<br>Cambodia</h3>
+              <div class="flex flex-col gap-[30px] items-start relative z-10">
+                <p class="text-[16px] font-medium text-white tracking-[-0.32px] leading-[24px]">Simple bookkeeping<br>solution.</p>
+                <div class="w-[32px] h-[32px] border border-white rounded-[5px] flex items-center justify-center hover:bg-white/20 transition-colors">
+                  <svg class="w-[5px] h-[10px] text-white" fill="currentColor" viewBox="0 0 5 10"><path d="M0 0l5 5-5 5z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Morningmate -->
+          <div class="pt-[70px]">
+            <div class="group bg-violet rounded-[16px] w-[240px] h-[480px] p-[30px] flex flex-col justify-between relative overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer">
+              <h3 class="text-[26px] font-bold text-white tracking-[-0.52px] leading-[34px] relative z-10">Morningmate</h3>
+              <div class="flex flex-col gap-[30px] items-start relative z-10">
+                <p class="text-[16px] font-medium text-white tracking-[-0.32px] leading-[24px]">Project-based<br>collaboration tools.</p>
+                <div class="flex items-center gap-2 border border-white rounded-[5px] px-[10px] py-[4px] hover:bg-white/20 transition-colors">
+                  <span class="text-white text-[12px] tracking-[-0.24px]">Details</span>
+                  <svg class="w-[5px] h-[10px] text-white" fill="currentColor" viewBox="0 0 5 10"><path d="M0 0l5 5-5 5z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom connectors / labels -->
+        <div class="flex gap-[26px] items-end mt-8">
+          <div class="flex flex-col items-center w-[481px]">
+            <!-- Dashed bracket -->
+            <svg class="w-[481px] h-[170px]" viewBox="0 0 481 170" fill="none">
+              <path d="M1 0 V150 H240 V170 M480 0 V150 H240 V170" stroke="#ccc" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+              <circle cx="240" cy="170" r="5" fill="#52576b"/>
+            </svg>
+            <span class="text-[18px] font-medium text-grey-400 tracking-[-0.36px] mt-[18px]">B2B SaaS Platform</span>
+          </div>
+          <div class="flex flex-col items-center w-[185px]">
+            <svg class="w-[2px] h-[170px]" viewBox="0 0 2 170" fill="none">
+              <path d="M1 0 V170" stroke="#6449fc" stroke-width="2" stroke-dasharray="8 6"/>
+              <circle cx="1" cy="170" r="5" fill="#6449fc"/>
+            </svg>
+            <span class="text-[18px] font-medium text-violet tracking-[-0.36px] mt-[18px]">B2B Fintech Solutions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS & MILESTONES ===== -->
+  <section class="py-16 px-6 md:px-16">
+    <div class="max-w-[1152px] mx-auto">
+      <!-- Achievement Card -->
+      <div class="bg-[#f6fbff] border border-[#d1e3fa] rounded-[24px] p-8 md:p-16 flex flex-col lg:flex-row items-start gap-8 mb-[42px]">
+        <div class="flex-1">
+          <h2 class="text-[48px] font-semibold text-grey-500 tracking-[-2.88px] leading-[60px] mb-4">
+            Achievements<br>&amp; Milestones
+          </h2>
+          <p class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] leading-[32px] opacity-90">Sneak peek of our success story</p>
+        </div>
+        <div class="flex flex-col gap-[30px]">
+          <div class="flex gap-[34px] items-center">
+            <span class="text-[48px] font-extrabold text-grey-500 tracking-[-1.44px] w-[128px]">12</span>
+            <span class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] opacity-90">Year Experience</span>
+          </div>
+          <div class="flex gap-[34px] items-center">
+            <span class="text-[48px] font-extrabold text-grey-500 tracking-[-1.44px] w-[128px]">200+</span>
+            <span class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] opacity-90">Solution</span>
+          </div>
+          <div class="flex gap-[34px] items-center">
+            <span class="text-[48px] font-extrabold text-grey-500 tracking-[-1.44px] w-[128px]">100+</span>
+            <span class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] opacity-90">Customer</span>
+          </div>
+          <div class="flex gap-[34px] items-center">
+            <span class="text-[48px] font-extrabold text-grey-500 tracking-[-1.44px] w-[128px]">6</span>
+            <span class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] opacity-90">Products</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trusted By -->
+      <p id="partners" class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] text-center leading-[32px] mb-[42px]">Trusted by people at</p>
+
+      <div class="bg-white border border-[#d1e3fa] rounded-[24px] overflow-hidden mb-[42px]">
+        <!-- Row 1 -->
+        <div class="grid grid-cols-2 md:grid-cols-4 border-b border-[#d1e3fa]">
+          <div class="flex items-center justify-center gap-4 h-[94px] border-r border-[#d1e3fa] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <img src="assets/partner-chokchey.png" alt="ChokChey" class="w-[64px] h-[64px] rounded-[6.4px] object-cover">
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">ChokChey<br>Finance Plc.</span>
+          </div>
+          <div class="flex items-center justify-center gap-4 h-[94px] border-r border-[#d1e3fa] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <img src="assets/partner-bnkc.png" alt="BNKC" class="w-[64px] h-[64px] rounded-[6.4px] object-cover">
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">BNKC (Cambodia)<br>Microfinance PLC</span>
+          </div>
+          <div class="flex items-center justify-center gap-4 h-[94px] border-r border-[#d1e3fa] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <div class="w-[64px] h-[64px] rounded-[6.4px] bg-[#0067fe] flex items-center justify-center p-1 shrink-0">
+              <img src="assets/partner-nonghyup.png" alt="NongHyup" class="max-w-full max-h-full object-contain">
+            </div>
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">NongHyup Finance (Cambodia) Plc.</span>
+          </div>
+          <div class="flex items-center justify-center gap-4 h-[94px] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <div class="w-[64px] h-[64px] rounded-[6.4px] bg-white flex items-center justify-center p-1 shrink-0">
+              <img src="assets/partner-bbu.png" alt="Build Bright University" class="max-w-full max-h-full object-contain">
+            </div>
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">Build Bright<br>University</span>
+          </div>
+        </div>
+        <!-- Row 2 -->
+        <div class="grid grid-cols-2 md:grid-cols-4">
+          <div class="flex items-center justify-center gap-4 h-[94px] border-r border-[#d1e3fa] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <div class="w-[64px] h-[64px] rounded-[6.4px] bg-white flex items-center justify-center p-1 shrink-0">
+              <img src="assets/partner-csc.png" alt="CSC" class="max-w-full max-h-full object-contain">
+            </div>
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">CSC<br>Security Service</span>
+          </div>
+          <div class="flex items-center justify-center gap-4 h-[94px] border-r border-[#d1e3fa] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <div class="w-[64px] h-[64px] rounded-[6.4px] bg-white flex items-center justify-center p-1 shrink-0">
+              <img src="assets/partner-anhe.png" alt="ANHE" class="max-w-full max-h-full object-contain">
+            </div>
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">ANHE Asset<br>Management</span>
+          </div>
+          <div class="flex items-center justify-center gap-4 h-[94px] border-r border-[#d1e3fa] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <div class="w-[64px] h-[64px] rounded-[6.4px] bg-white flex items-center justify-center p-1 shrink-0">
+              <img src="assets/partner-prime.png" alt="Prime" class="max-w-full max-h-full object-contain">
+            </div>
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">Prime<br>Mincrofinance</span>
+          </div>
+          <div class="flex items-center justify-center gap-4 h-[94px] px-4 hover:bg-blue-50 transition-colors cursor-pointer">
+            <img src="assets/partner-chokchey.png" alt="ChokChey" class="w-[64px] h-[64px] rounded-[6.4px] object-cover">
+            <span class="text-[14px] font-medium text-grey-400 tracking-[-0.42px] w-[120px]">ChokChey<br>Finance Plc.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bank Partnership -->
+      <p class="text-[24px] font-medium text-grey-400 tracking-[-0.72px] text-center leading-[32px] mb-[42px]">Bank Partnership</p>
+
+      <div class="border border-[#d1e3fa] rounded-[24px] overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-3">
+          <div class="flex items-center justify-center h-[94px] border-r border-[#d1e3fa] hover:bg-blue-50 transition-colors cursor-pointer">
+            <img src="assets/bank-kbprasac.png" alt="KB PRASAC Bank" class="h-[40px] w-auto">
+          </div>
+          <div class="flex items-center justify-center h-[94px] border-r border-[#d1e3fa] hover:bg-blue-50 transition-colors cursor-pointer">
+            <!-- Shinhan Bank text logo -->
+            <div class="flex items-center gap-2">
+              <svg class="w-[40px] h-[40px]" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="20" fill="#0046FF"/>
+                <text x="20" y="26" text-anchor="middle" fill="white" font-size="18" font-weight="bold">S</text>
+              </svg>
+              <span class="text-[22px] font-bold text-[#0046FF] tracking-tight">Shinhan Bank</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-center h-[94px] hover:bg-blue-50 transition-colors cursor-pointer">
+            <!-- PPCBank text logo -->
+            <div class="flex items-center gap-1">
+              <svg class="w-[36px] h-[36px]" viewBox="0 0 36 36" fill="none">
+                <path d="M0 18L18 0L36 18L18 36Z" fill="#2851E5"/>
+                <path d="M9 18L18 9L27 18L18 27Z" fill="white"/>
+              </svg>
+              <span class="text-[24px] font-extrabold tracking-tight"><span class="text-[#2851E5]">PPC</span><span class="text-grey-500">Bank</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="relative h-[420px] flex items-center justify-center overflow-hidden">
+    <img src="assets/cta-bg.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative z-10 flex flex-col items-center gap-[30px] max-w-[812px] mx-auto px-6 text-center">
+      <h2 class="text-[36px] md:text-[48px] font-semibold text-white leading-[60px] tracking-[-2.88px]">No.1 B2B Fintech Company in Indochina</h2>
+      <div class="flex items-center gap-4">
+        <a href="mailto:info@kosign.com.kh" class="text-[18px] font-medium text-white tracking-[-1.08px] underline hover:text-blue-200 transition-colors">info@kosign.com.kh</a>
+        <img src="assets/icon-mail.svg" alt="Email" class="w-[22px] h-[22px]">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-t border-[#d4d4d4] px-8 lg:px-16 py-16">
+    <div class="max-w-[1152px] mx-auto flex flex-col lg:flex-row items-start justify-between gap-10">
+      <!-- Logo -->
+      <a href="index.html" class="shrink-0">
+        <img src="assets/footer-logo.png" alt="KOSIGN" class="h-[50px] w-auto">
+      </a>
+
+      <!-- Address -->
+      <div class="text-[14px] font-medium text-grey-500 tracking-[-0.28px] leading-[22px]">
+        <p>#C168 (Tela Office Building 2nd Floor), Russian Federation Blvd (#110),</p>
+        <p>Toeuk Thla, Sen Sok, Phnom Penh, Cambodia</p>
+        <br>
+        <p>Business Hour: Mon - Fri (08:00 to 17:00)</p>
+        <p>Email: info@kosign.com.kh</p>
+        <p>Tel: (+855) 23 900 530</p>
+        <br>
+        <p>&copy; 2026 KOSIGN (Cambodia) Investment Co.,Ltd.</p>
+      </div>
+
+      <!-- Right column -->
+      <div class="flex flex-col items-end justify-between self-stretch gap-6">
+        <button class="flex items-center gap-[30px] bg-white border border-grey-200 rounded-[5px] px-[10px] py-[10px] h-[38px] text-[14px] font-medium text-grey-500 hover:border-gray-400 transition-colors">
+          Family site
+          <img src="assets/icon-down.svg" alt="" class="w-[22px] h-[18px]">
+        </button>
+        <div class="flex gap-4">
+          <a href="#" class="hover:opacity-70 transition-opacity">
+            <img src="assets/icon-facebook.svg" alt="Facebook" class="w-[28px] h-[28px]">
+          </a>
+          <a href="#" class="hover:opacity-70 transition-opacity">
+            <img src="assets/icon-linkedin.svg" alt="LinkedIn" class="w-[28px] h-[28px]">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // Accordion
+    function toggleAccordion(item) {
+      const parent = item.parentElement;
+      const allItems = parent.querySelectorAll('.accordion-item');
+
+      allItems.forEach(function(el) {
+        if (el !== item) {
+          el.classList.remove('active');
+          const chevron = el.querySelector('.chevron-icon');
+          if (chevron) {
+            chevron.classList.add('rotate-180');
+          }
+        }
+      });
+
+      item.classList.toggle('active');
+      const chevron = item.querySelector('.chevron-icon');
+      if (chevron) {
+        if (item.classList.contains('active')) {
+          chevron.classList.remove('rotate-180');
+        } else {
+          chevron.classList.add('rotate-180');
+        }
+      }
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+        // Close mobile menu if open
+        document.getElementById('mobileMenu').classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
